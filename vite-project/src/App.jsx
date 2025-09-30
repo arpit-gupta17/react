@@ -1,11 +1,20 @@
-import "./App.css"
+import "./App.css";
+import {Title} from "./title.jsx";
 
-function App() {
- 
 
-  return <h1>Hello World</h1>
-    
-  
+function Description(){
+  return <h3>I am the description</h3>;
 }
 
+function App() {
+ return (
+  <div>
+    <Title/>
+    <Description/>
+     <Title/>
+    <Description/>
+  </div>
+ );
+
+}
 export default App;
